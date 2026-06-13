@@ -1,25 +1,22 @@
 # 🌳 Tree Rotation Visualizer
 
-Tree Rotation Visualizer is an interactive web-based application that helps users understand and visualize **Binary Search Tree (BST) and AVL Tree rotation operations** through animations.
+Tree Rotation Visualizer is an interactive web-based application designed to visualize and understand important **Data Structures concepts like Binary Search Trees, B-Trees, B+ Trees, and tree balancing operations**.
 
-The project demonstrates how different tree balancing techniques work by visually showing rotations like **Left Rotation, Right Rotation, Left-Right Rotation, and Right-Left Rotation**.
-
-This tool is designed to make complex **Data Structures and Algorithms (DSA)** concepts easier to understand through an interactive graphical interface.
+The project provides a graphical way to explore how tree structures change during insertion, traversal, and rotation operations, making complex DSA concepts easier to learn and understand.
 
 ---
 
 # 🚀 Features
 
-- 🌲 Interactive Binary Search Tree visualization
-- 🔄 Visual representation of tree rotations
-- ⬅️ Left Rotation animation
-- ➡️ Right Rotation animation
-- 🔁 Left-Right Rotation
-- 🔁 Right-Left Rotation
-- ➕ Insert nodes dynamically
-- 🗑️ Delete nodes (if implemented)
-- 🎨 Clean and user-friendly interface
-- 📚 Helps understand AVL Tree balancing concepts
+- 🌲 Interactive tree visualization
+- 🔄 Visualization of tree rotation operations
+- 🌳 Binary Search Tree (BST) implementation
+- 🌿 B-Tree visualization
+- 🌱 B+ Tree visualization
+- ➕ Dynamic node operations
+- 🔍 Tree traversal representation
+- 🎨 Clean and interactive user interface
+- ⚡ Backend support for handling tree operations
 
 ---
 
@@ -31,13 +28,23 @@ This tool is designed to make complex **Data Structures and Algorithms (DSA)** c
 - CSS3
 - JavaScript
 
-## Concepts Implemented
+## Backend
+
+- Node.js
+- Express.js
+
+## Data Structures & Algorithms
 
 - Binary Search Tree (BST)
-- AVL Tree
-- Tree Traversal
+- B-Tree
+- B+ Tree
 - Tree Rotations
-- Data Structures & Algorithms
+- Tree Traversal Algorithms
+
+## Tools
+
+- Git & GitHub
+- REST APIs
 
 ---
 
@@ -47,11 +54,28 @@ This tool is designed to make complex **Data Structures and Algorithms (DSA)** c
 tree-rotation-visualizer/
 
 │
-├── index.html
-├── style.css
-├── script.js
-├── assets/
+├── backend/
+│   │
+│   ├── src/
+│   │   ├── routes/
+│   │   ├── trees/
+│   │   ├── app.js
+│   │   └── server.js
+│   │
+│   ├── package.json
+│   └── package-lock.json
 │
+├── frontend/
+│   │
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   ├── btree.html
+│   ├── btree.js
+│   ├── bplustree.html
+│   └── bplus.js
+│
+├── .gitignore
 └── README.md
 ```
 
@@ -65,13 +89,23 @@ tree-rotation-visualizer/
 git clone https://github.com/ankita12365/tree-rotation-visualizer.git
 ```
 
-## 2. Open project folder
+## 2. Navigate to project folder
 
 ```bash
 cd tree-rotation-visualizer
 ```
 
-## 3. Run the project
+---
+
+# ▶️ Frontend Setup
+
+Open the frontend folder:
+
+```bash
+cd frontend
+```
+
+Run:
 
 Open:
 
@@ -79,107 +113,102 @@ Open:
 index.html
 ```
 
-in any modern web browser.
+in your browser.
 
-OR run using a local server:
+---
+
+# ▶️ Backend Setup
+
+Open another terminal:
 
 ```bash
-npx http-server
+cd backend
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start backend server:
+
+```bash
+npm start
 ```
 
 ---
 
 # 🧠 How It Works
 
-1. User inserts nodes into the tree
-2. The application creates a Binary Search Tree structure
-3. Tree imbalance is detected
-4. Required rotation operation is performed
-5. The updated balanced tree is displayed visually
+1. User interacts with the tree visualization interface
+2. Nodes are created and managed using tree algorithms
+3. Tree operations are performed based on selected structure
+4. The updated tree is rendered visually
+5. Users can observe how different operations affect tree balance and structure
 
 ---
 
-# 🔄 Tree Rotations Explained
+# 🌳 Implemented Data Structures
 
-## Right Rotation
+## Binary Search Tree (BST)
 
-Used when the left subtree becomes heavier.
+A Binary Search Tree organizes data where:
 
-Example:
+- Left child contains smaller values
+- Right child contains larger values
 
-```
-        y
-       /
-      x
-
-After rotation:
-
-       x
-        \
-         y
-```
+Used for efficient searching, insertion, and deletion operations.
 
 ---
 
-## Left Rotation
+## B-Tree
 
-Used when the right subtree becomes heavier.
+B-Tree is a self-balancing tree structure commonly used in:
 
-Example:
-
-```
-    x
-     \
-      y
-
-After rotation:
-
-        y
-       /
-      x
-```
+- Databases
+- File systems
+- Large-scale storage systems
 
 ---
 
-## Left-Right Rotation
+## B+ Tree
 
-Combination of:
-- Left rotation
-- Right rotation
-
-Used to balance left-heavy right subtree cases.
+B+ Tree improves B-Tree operations by storing actual data only at leaf nodes and maintaining linked leaves for efficient searching.
 
 ---
 
-## Right-Left Rotation
+# 🔄 Tree Operations Visualized
 
-Combination of:
-- Right rotation
-- Left rotation
+The project demonstrates:
 
-Used to balance right-heavy left subtree cases.
+- Node insertion
+- Tree traversal
+- Tree balancing
+- Rotation concepts
+- Structural changes after operations
 
 ---
 
 # 🎯 Learning Objectives
 
-This project helps in understanding:
+This project helps users understand:
 
-- How BST works
-- Why AVL trees require balancing
-- How rotations maintain tree height
-- How DSA concepts are applied visually
+- How tree data structures work
+- How balancing maintains efficiency
+- How rotations modify tree structure
+- Practical visualization of DSA concepts
 
 ---
 
 # 🔮 Future Improvements
 
-- Add AVL tree automatic balancing
-- Add step-by-step rotation explanation
-- Add traversal visualization
-- Add animation speed controls
-- Add graph export feature
-- Add support for Red-Black Trees
+- Add AVL Tree visualization
+- Add Red-Black Tree support
+- Add step-by-step animation controls
+- Add complexity analysis display
+- Add more interactive DSA algorithms
+- Improve UI animations
 
 ---
 
